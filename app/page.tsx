@@ -1,103 +1,159 @@
-import Image from "next/image";
+import LogoLoop from './components/LogoLoop';
+
+const clientLogos = [
+  { src: "/logos/1.png", alt: "Client 1", href: "#" },
+  { src: "/logos/2.png", alt: "Client 2", href: "#" },
+  { src: "/logos/3.png", alt: "Client 3", href: "#" },
+  { src: "/logos/4.png", alt: "Client 4", href: "#" },
+  { src: "/logos/5.png", alt: "Client 5", href: "#" },
+  { src: "/logos/6.png", alt: "Client 6", href: "#" },
+  { src: "/logos/7.png", alt: "Client 7", href: "#" },
+];
 
 export default function Home() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+    <div className="md:px-0 px-0">
+      <section
+        className="relative h-screen min-h-[560px] w-full overflow-hidden rounded-2xl bg-no-repeat bg-top md:bg-center bg-cover sm:px-0 px-6"
+        style={{ backgroundImage: "url('/hero-background.jpg')" }}
+      >
+        <div className="absolute inset-0" style={{ background: "linear-gradient(135deg, rgba(60,91,163,0.85) 0%, rgba(80,168,72,0.85) 100%)" }} />
+        <div className="relative z-[1] mx-auto max-w-7xl h-full flex flex-col items-start justify-center text-left px-0 ">
+          <div>
+            <h1 className="text-white drop-shadow-md text-4xl sm:text-7xl font-extrabold tracking-tight">
+              Global Logistics.
+            </h1>
+            <div className="mt-2">
+              <ScrollFloat containerClassName="!my-2" textClassName="text-white">
+                Individual Solutions.
+              </ScrollFloat>
+            </div>
+            <div className="mt-10">
+              <a href="#services" className="inline-block rounded-xl bg-white/20 backdrop-blur-md text-white px-8 py-4 text-base sm:text-lg font-semibold ring-1 ring-white/30 hover:bg-white/30">
+                Learn More
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
+      <section className="mx-auto max-w-7xl py-16 px-3">
+        <div className="relative overflow-hidden rounded-2xl bg-[#3c5ba3]">
+          <div className="relative mx-auto max-w-4xl text-center px-6 py-12 sm:px-12">
+            <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-white">
+              Caring for and Connecting Your Product to the World for Over 100 Years.
+            </h2>
+            <p className="mt-4 text-base sm:text-lg text-white/90">
+              Worldwide coverage – local knowhow. We service businesses of all sizes.
+            </p>
+            <p className="mt-4 text-base sm:text-lg text-white/90">
+              At Damco we make it our mission to take away the complexities and provide you with a freight forwarding service that enables your business to grow.
+            </p>
+            <div className="mt-8 flex items-center justify-center gap-4">
+              <a
+                href="/contact"
+                className="inline-flex items-center justify-center h-11 px-5 rounded-xl bg-[#50a848] text-white text-sm font-semibold shadow-sm ring-1 ring-white/20 hover:opacity-90"
+              >
+                Let’s Talk
+              </a>
+              <a
+                href="#services"
+                className="inline-flex items-center justify-center h-11 px-5 rounded-xl text-white text-sm font-semibold ring-1 ring-white/40 hover:bg-white/10"
+              >
+                Explore services
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-7xl py-16 px-3">
+        <div className="mx-auto max-w-2xl lg:mx-0 mb-12">
+          <h2 className="text-pretty text-4xl font-semibold tracking-tight text-gray-900 sm:text-5xl dark:text-white">
+            Our Clients
+          </h2>
+          <p className="mt-4 text-base text-gray-600 dark:text-gray-400">
+            Trusted by leading companies worldwide
+          </p>
+        </div>
+        
+        <div style={{ height: '220px', position: 'relative', overflow: 'hidden'}}>
+          <LogoLoop
+            logos={clientLogos}
+            speed={80}
+            direction="left"
+            logoHeight={200}
+            gap={100}
+            pauseOnHover
+            scaleOnHover
+            fadeOut
+            fadeOutColor="#ffffff"
+            ariaLabel="Client logos"
+          />
+        </div>
+      </section>
+
+      <section id="services" className="mx-auto max-w-7xl py-16 px-3">
+        <div className="mx-auto max-w-2xl lg:mx-0">
+          <h2 className="text-pretty text-4xl font-semibold tracking-tight text-gray-900 sm:text-5xl dark:text-white">
+            Services
+          </h2>
+        </div>
+
+        <div className="mx-auto mt-10 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 lg:gap-8">
+          <a href="/services/warehousing" className="relative h-48 sm:h-56 md:h-64 rounded-xl overflow-hidden group shadow-sm ring-1 ring-black/10">
+            <div className="absolute inset-0 bg-center bg-cover opacity-70 group-hover:opacity-90 transition-opacity duration-300" style={{ backgroundImage: "url('/warehousing.jpeg')" }} />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent" />
+            <div className="absolute bottom-0 left-0 right-0 p-4">
+              <h3 className="text-white text-lg font-semibold">Warehousing</h3>
+            </div>
           </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
+
+          <a href="/services/transportation" className="relative h-48 sm:h-56 md:h-64 rounded-xl overflow-hidden group shadow-sm ring-1 ring-black/10">
+            <div className="absolute inset-0 bg-center bg-cover opacity-70 group-hover:opacity-90 transition-opacity duration-300" style={{ backgroundImage: "url('/transport.jpg')" }} />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent" />
+            <div className="absolute bottom-0 left-0 right-0 p-4">
+              <h3 className="text-white text-lg font-semibold">Transportation</h3>
+            </div>
+          </a>
+
+          <a href="/services/ocean-freight" className="relative h-48 sm:h-56 md:h-64 rounded-xl overflow-hidden group shadow-sm ring-1 ring-black/10">
+            <div className="absolute inset-0 bg-center bg-cover opacity-70 group-hover:opacity-90 transition-opacity duration-300" style={{ backgroundImage: "url('/ocean.jpg')" }} />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent" />
+            <div className="absolute bottom-0 left-0 right-0 p-4">
+              <h3 className="text-white text-lg font-semibold">Ocean Freight</h3>
+            </div>
+          </a>
+
+          <a href="/services/air-freight" className="relative h-48 sm:h-56 md:h-64 rounded-xl overflow-hidden group shadow-sm ring-1 ring-black/10">
+            <div className="absolute inset-0 bg-center bg-cover opacity-70 group-hover:opacity-90 transition-opacity duration-300" style={{ backgroundImage: "url('/air.jpeg')" }} />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent" />
+            <div className="absolute bottom-0 left-0 right-0 p-4">
+              <h3 className="text-white text-lg font-semibold">Air Freight</h3>
+            </div>
+          </a>
+
+          <a href="/services/customs-clearance" className="relative h-48 sm:h-56 md:h-64 rounded-xl overflow-hidden group shadow-sm ring-1 ring-black/10">
+            <div className="absolute inset-0 bg-center bg-cover opacity-70 group-hover:opacity-90 transition-opacity duration-300" style={{ backgroundImage: "url('/custom.jpg')" }} />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent" />
+            <div className="absolute bottom-0 left-0 right-0 p-4">
+              <h3 className="text-white text-lg font-semibold">Customs Clearance</h3>
+            </div>
+          </a>
+
+          <a href="/services/project-logistics" className="relative h-48 sm:h-56 md:h-64 rounded-xl overflow-hidden group shadow-sm ring-1 ring-black/10">
+            <div className="absolute inset-0 bg-center bg-cover opacity-70 group-hover:opacity-90 transition-opacity duration-300" style={{ backgroundImage: "url('/project.jpg')" }} />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent" />
+            <div className="absolute bottom-0 left-0 right-0 p-4">
+              <h3 className="text-white text-lg font-semibold">Project Logistics</h3>
+            </div>
           </a>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
+      </section>
+
+      
     </div>
   );
 }
+
+import ScrollFloat from "./components/ScrollFloat";
