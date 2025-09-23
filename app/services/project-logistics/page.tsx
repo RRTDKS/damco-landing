@@ -65,7 +65,7 @@ export default function ProjectLogisticsPage() {
               We Get Things Done.
             </h2>
             <p className="text-xl md:text-2xl text-white/80 max-w-3xl mx-auto leading-relaxed mb-12">
-              At Damco we offer a turnkey logistics platform that's ready to accompany you from project conception till the very end.
+              At Damco we offer a turnkey logistics platform that&apos;s ready to accompany you from project conception till the very end.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <div className="inline-block px-8 py-4 bg-white/20 backdrop-blur-md border border-white/30 rounded-full">

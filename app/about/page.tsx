@@ -3,7 +3,6 @@
 import React, { useRef, useEffect } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import GlassSurface from '../components/GlassSurface';
 
 // Register GSAP plugins
 if (typeof window !== 'undefined') {
@@ -267,7 +266,7 @@ export default function AboutPage() {
                 A Legacy of Excellence
               </h2>
               <p className="text-xl text-gray-700 leading-relaxed">
-                From the founding of C.W.H. van Dam & Co in 1905 to today's global Damco network, 
+                From the founding of C.W.H. van Dam & Co in 1905 to today&apos;s global Damco network, 
                 we have continuously evolved to meet the changing needs of international trade. 
                 Our journey reflects a commitment to innovation, reliability, and customer success 
                 that spans over a century of logistics expertise.

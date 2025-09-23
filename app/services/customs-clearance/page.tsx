@@ -142,7 +142,7 @@ export default function CustomsClearancePage() {
                   </div>
                   <h3 className="text-3xl font-bold text-gray-900 mb-4">Bonded Warehousing</h3>
                   <p className="text-lg text-gray-600 leading-relaxed">
-                    We can arrange for bonded warehousing in transit zones, adding another link to your supply chain, ensuring flexibility and convenience for your cargo's movements.
+                    We can arrange for bonded warehousing in transit zones, adding another link to your supply chain, ensuring flexibility and convenience for your cargo&apos;s movements.
                   </p>
                 </div>
 

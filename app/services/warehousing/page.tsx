@@ -65,7 +65,7 @@ export default function WarehousingPage() {
               Safe storage, anytime, always!
             </h2>
             <p className="text-xl md:text-2xl text-white/80 max-w-3xl mx-auto leading-relaxed mb-12">
-              We offer complementary services to support and streamline our customers' supply chain needs. We offer professional warehousing services to our Lebanese clients.
+              We offer complementary services to support and streamline our customers&apos; supply chain needs. We offer professional warehousing services to our Lebanese clients.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <div className="inline-block px-8 py-4 bg-white/20 backdrop-blur-md border border-white/30 rounded-full">
@@ -120,7 +120,7 @@ export default function WarehousingPage() {
                 <div className="border-t border-gray-200 pt-6">
                   <div className="bg-gradient-to-r from-[#3c5ba3]/10 to-[#50a848]/10 rounded-xl p-6">
                     <h5 className="font-semibold text-gray-900 mb-2">Key Benefit:</h5>
-                    <p className="text-gray-600 font-medium">You'll never be billed for unused space.</p>
+                    <p className="text-gray-600 font-medium">You&apos;ll never be billed for unused space.</p>
                   </div>
                 </div>
               </div>
@@ -162,7 +162,7 @@ export default function WarehousingPage() {
                   </div>
                   <h3 className="text-2xl font-bold text-gray-900 mb-4">Strategic Location</h3>
                   <p className="text-lg text-gray-600 leading-relaxed mb-6">
-                    Our warehouses are strategically located in Beirut, in both the Beirut Port's Free Zone and Dekwaneh. This proximity to both the city and the main highways give us a competitive edge by allowing for quick distribution across Lebanon.
+                    Our warehouses are strategically located in Beirut, in both the Beirut Port&apos;s Free Zone and Dekwaneh. This proximity to both the city and the main highways give us a competitive edge by allowing for quick distribution across Lebanon.
                   </p>
                 </div>
 
@@ -170,7 +170,7 @@ export default function WarehousingPage() {
                   <div className="bg-gradient-to-r from-[#3c5ba3]/10 to-[#50a848]/10 rounded-xl p-6">
                     <h5 className="font-semibold text-gray-900 mb-2">Locations:</h5>
                     <ul className="space-y-1 text-gray-600">
-                      <li>• Beirut Port's Free Zone</li>
+                      <li>• Beirut Port&apos;s Free Zone</li>
                       <li>• Dekwaneh</li>
                     </ul>
                   </div>

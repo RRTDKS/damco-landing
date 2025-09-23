@@ -65,7 +65,7 @@ export default function AirFreightPage() {
               Get your products moving, fast!
             </h2>
             <p className="text-xl md:text-2xl text-white/80 max-w-3xl mx-auto leading-relaxed mb-12">
-              Air Freight ensures time-critical supply chains keep moving. Combined with other transportation modes, we're able to design and operate highly optimized operations, balancing speed and cost.
+              Air Freight ensures time-critical supply chains keep moving. Combined with other transportation modes, we&apos;re able to design and operate highly optimized operations, balancing speed and cost.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <div className="inline-block px-8 py-4 bg-white/20 backdrop-blur-md border border-white/30 rounded-full">
@@ -113,7 +113,7 @@ export default function AirFreightPage() {
                   </div>
                   <h3 className="text-2xl font-bold text-gray-900 mb-4">Direct and Express Freight</h3>
                   <p className="text-gray-600 leading-relaxed">
-                    Using Air Freight services, you're able to keep inventory costs to a minimum, while ensuring quick replenishment if your stock starts depleting.
+                    Using Air Freight services, you&apos;re able to keep inventory costs to a minimum, while ensuring quick replenishment if your stock starts depleting.
                   </p>
                 </div>
 
@@ -171,7 +171,7 @@ export default function AirFreightPage() {
                   </div>
                   <h3 className="text-2xl font-bold text-gray-900 mb-4">Door to Door</h3>
                   <p className="text-gray-600 leading-relaxed">
-                    We partner with carriers around the globe to offer our clients a complete tool-set of services. We're able to handle door to port and port to door services using trusted inland transportation providers.
+                    We partner with carriers around the globe to offer our clients a complete tool-set of services. We&apos;re able to handle door to port and port to door services using trusted inland transportation providers.
                   </p>
                 </div>
 

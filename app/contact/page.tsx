@@ -1,7 +1,6 @@
 "use client";
 
 import React, { useState } from 'react';
-import GlassSurface from '../components/GlassSurface';
 
 export default function ContactPage() {
   const [formData, setFormData] = useState({
@@ -35,7 +34,7 @@ export default function ContactPage() {
             Get in Touch
           </h1>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Interested in working with us? Need more information? Please leave us a message and your contact details and we'll get back to you.
+            Interested in working with us? Need more information? Please leave us a message and your contact details and we&apos;ll get back to you.
           </p>
         </div>
 

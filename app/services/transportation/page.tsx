@@ -65,7 +65,7 @@ export default function TransportationPage() {
               All your inland transportation needs.
             </h2>
             <p className="text-xl md:text-2xl text-white/80 max-w-3xl mx-auto leading-relaxed mb-12">
-              Get transportation quotations fast! From LTL to multi-truckload movements, we've got you covered.
+              Get transportation quotations fast! From LTL to multi-truckload movements, we&apos;ve got you covered.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <div className="inline-block px-8 py-4 bg-white/20 backdrop-blur-md border border-white/30 rounded-full">
@@ -113,7 +113,7 @@ export default function TransportationPage() {
                   </div>
                   <h3 className="text-2xl font-bold text-gray-900 mb-4">We Know Transportation</h3>
                   <p className="text-lg text-gray-600 leading-relaxed mb-6">
-                    Inland transportation is one of the key aspect of global supply chains. Our extensive experience in this field and with the help of key partners, we're able to complement our clients' needs and provide a comprehensive set of tools to enable their products' movements.
+                    Inland transportation is one of the key aspect of global supply chains. Our extensive experience in this field and with the help of key partners, we&apos;re able to complement our clients&apos; needs and provide a comprehensive set of tools to enable their products&apos; movements.
                   </p>
                 </div>
 
@@ -171,7 +171,7 @@ export default function TransportationPage() {
                   </div>
                   <h3 className="text-2xl font-bold text-gray-900 mb-4">Cargo Agnostic</h3>
                   <p className="text-lg text-gray-600 leading-relaxed mb-6">
-                    We'll select the best people to handle the job, depending on our customers' needs.
+                    We&apos;ll select the best people to handle the job, depending on our customers&apos; needs.
                   </p>
                 </div>
 
