@@ -3,7 +3,7 @@ import Link from "next/link";
 
 const SiteFooter: React.FC = () => {
   return (
-    <footer className="mt-16 border-t border-black/10 bg-[#3c5ba3] text-white">
+    <footer className="mt-16 border-t border-black/10 bg-[#3c5ba3] text-white relative z-20">
       <div className="mx-auto w-full max-w-6xl px-6 py-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 text-sm">
         <div>
           <h3 className="font-semibold mb-3">Follow us</h3>
